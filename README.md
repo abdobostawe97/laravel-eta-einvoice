@@ -35,7 +35,7 @@ composer require abdobostawe97/laravel-eta-einvoice
 php artisan vendor:publish --tag=eta-einvoice-config
 ```
 
-Requires PHP 8.1+ with `ext-openssl`, and Laravel 10, 11 or 12.
+Requires PHP 8.2+ with `ext-openssl`, and Laravel 11 or 12.
 
 ```dotenv
 ETA_EINVOICE_TOKEN=...
